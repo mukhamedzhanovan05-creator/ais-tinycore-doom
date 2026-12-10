@@ -1,3 +1,9 @@
+<img width="1792" height="1302" alt="Снимок экрана 2026-12-10 в 1 47 16 PM" src="https://github.com/user-attachments/assets/38346f7c-c31c-434f-a1ea-d2053bbf7433" />
+<img width="1684" height="1474" alt="Снимок экрана 2026-12-10 в 1 52 53 PM" src="https://github.com/user-attachments/assets/4b0f730f-a059-48f3-bca7-136dcaf338fe" />
+<img width="1400" height="1100" alt="Снимок экрана 2026-12-10 в 2 01 48 PM" src="https://github.com/user-attachments/assets/f093808e-67b7-4973-8996-18e6a3f6a7c7" />
+<img width="1488" height="1078" alt="Снимок экрана 2026-12-10 в 3 19 45 PM" src="https://github.com/user-attachments/assets/8ab1eb1e-fb1b-49f3-80b0-cdc2cd124b35" />
+<img width="1432" height="862" alt="Снимок экрана 2026-12-10 в 3 24 41 PM" src="https://github.com/user-attachments/assets/28adf2fe-13aa-4a6c-8845-de2dcbe88ef6" />
+<img width="1432" height="862" alt="Снимок экрана 2026-12-10 в 3 26 44 PM" src="https://github.com/user-attachments/assets/772d1f53-4fcd-4661-8075-a0ef5c6c3c90" />
 # Установка Tiny Core Linux в виртуальную машину и запуск игры DOOM
 
 ## Cсылки на скачивание
